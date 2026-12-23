@@ -2,14 +2,10 @@
 Talha (@savageazhar) ke liye, 23 Dec 2026 raat ko ready kiya gaya.
 Upstream: https://github.com/FujiwaraChoki/MoneyPrinterV2 (Python 3.12)
 
-## Sach pehle
-- Fork abhi tumhare account par nahi hai (23 Dec, ~1:05am IST check: `user:savageazhar MoneyPrinterV2` = 0 results).
-- Dono kaam — sort-downloads repo banana aur ye fork — ek hi step par atke hain: Muse GitHub App install karke repositories select karna ("All repositories" best rahega, taaki naye repos bhi cover hon).
-- Ya tum khud 10 second mein fork kar sakte ho: https://github.com/FujiwaraChoki/MoneyPrinterV2/fork
-- Access milte hi main bina dobara poochhe ye teen kaam kar dunga (tumne 22 Dec raat ko dono approve kiye the):
-  1. `sort-downloads` repo bana ke ready files push (`~/workspace/github/sort-downloads/` — dono scripts + README, reel link ke saath)
-  2. MoneyPrinterV2 fork (agar tumne khud nahi kiya)
-  3. Fork par pehla branch `apna-version` bana ke neeche wala plan README mein daalna
+## Status (updated 23 Dec 2026)
+- Fork ho gaya hai aur rename karke `root-access-automation` ban gaya hai; kaam `root-access` branch par hota hai.
+- `sort-downloads` ka alag repo bhi live hai: https://github.com/savageazhar/sort-downloads
+- Pehle modules push ho chuke hain: `modules/sort-downloads/`, `modules/find-big-files/`, aur `templates/reel-script-template.md`.
 
 ## Apna version = kya rakhein, kya hatayein
 Upstream ke 4 hisse: YouTube Shorts Automator, Twitter Bot, Amazon Affiliate, local-business cold outreach.
@@ -28,7 +24,7 @@ Upstream ke 4 hisse: YouTube Shorts Automator, Twitter Bot, Amazon Affiliate, lo
 3. **Hinglish README** — jaise tum baat karte ho. Indian dev audience ke liye yehi alag pehchan hai.
 
 ## Pehle 3 commits (fork ke baad, isi order mein)
-1. `docs: apna version plan` — ye file README ke top par, upstream credit ke saath (license GPL hai, credit aur license dono rakho).
+1. `docs: apna version plan` — ye file README ke top par, upstream credit ke saath (license AGPL-3.0 hai, credit aur license dono rakho).
 2. `feat: sort-downloads module` — dono scripts + safety notes (never deletes, never overwrites).
 3. `feat: reel script template` — ROOT ACCESS format ka template, ek example (Part 2) bhara hua.
 

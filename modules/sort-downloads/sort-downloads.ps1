@@ -8,5 +8,6 @@ Move-Item -Path *.jpg,*.jpeg,*.png,*.gif,*.webp -Destination Images -ErrorAction
 Move-Item -Path *.pdf,*.docx,*.doc,*.txt,*.xlsx,*.pptx -Destination Docs -ErrorAction SilentlyContinue
 Move-Item -Path *.mp3,*.wav,*.m4a -Destination Audio -ErrorAction SilentlyContinue
 Move-Item -Path *.mp4,*.mov,*.mkv -Destination Video -ErrorAction SilentlyContinue
+Get-ChildItem -File | Where-Object { $_.Name -notin @("sort-downloads.sh","sort-downloads.ps1") } | Move-Item -Destination Other -ErrorAction SilentlyContinue
 Write-Host "Done:"
 Get-ChildItem

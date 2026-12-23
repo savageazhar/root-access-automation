@@ -11,5 +11,6 @@ find . -maxdepth 1 -type f \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png
 find . -maxdepth 1 -type f \( -iname '*.pdf' -o -iname '*.docx' -o -iname '*.doc' -o -iname '*.txt' -o -iname '*.xlsx' -o -iname '*.pptx' \) -exec mv -n {} Docs/ \;
 find . -maxdepth 1 -type f \( -iname '*.mp3' -o -iname '*.wav' -o -iname '*.m4a' \) -exec mv -n {} Audio/ \;
 find . -maxdepth 1 -type f \( -iname '*.mp4' -o -iname '*.mov' -o -iname '*.mkv' \) -exec mv -n {} Video/ \;
+find . -maxdepth 1 -type f ! -name 'sort-downloads.sh' ! -name 'sort-downloads.ps1' -exec mv -n {} Other/ \;
 echo "Done:"
 ls -1
